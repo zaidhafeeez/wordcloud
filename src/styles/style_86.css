@@ -1,9 +1,9 @@
 .container {
-    display: flex;
-    padding: 20px;
+    display: block;
+    padding: 17px;
 }
 
 .element {
-    color: #02f33d;
-    margin: 17px;
+    color: #05559e;
+    margin: 6px;
 }
